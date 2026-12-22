@@ -21,5 +21,5 @@ app.MapGet("/discount", (decimal price, decimal percent) =>
 
     return Results.Ok(new { finalPrice = DiscountCalculator.Apply(price, percent) });
 });
-
+app.MapGet("/file", (string name) => File.ReadAllText(name));
 app.Run();
