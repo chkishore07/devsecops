@@ -84,5 +84,7 @@ jobs:
           target: http://localhost:5000/openapi/v1.json
           format: openapi
           allow_issue_writing: false
-          fail_action: false
+          fail_action: true
+          rules_file_name: .zap/rules.tsv
+          cmd_options: '-I'
           artifact_name: zap-report
